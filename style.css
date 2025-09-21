@@ -1,0 +1,62 @@
+:root {
+  --primary: #004a99;
+  --secondary: #ff7f00;
+  --light: #f9f9f9;
+  --dark: #333;
+}
+
+/* Reset */
+* {margin: 0; padding: 0; box-sizing: border-box;}
+body {font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: var(--dark); background: var(--light);}
+
+.container {width: 90%; max-width: 1200px; margin: auto;}
+
+/* Header */
+header {background: var(--primary); color: white;}
+.header-container {display: flex; align-items: center; justify-content: space-between; padding: 15px 0;}
+.logo {display: flex; align-items: center;}
+.logo img {height: 40px; margin-right: 10px;}
+nav a {color: white; margin-left: 15px; text-decoration: none; font-weight: 600;}
+nav a:hover {color: var(--secondary);}
+.menu-toggle {display: none; font-size: 24px; cursor: pointer;}
+
+/* Hero */
+.hero {background: url('hero.jpg') center/cover no-repeat; height: 90vh; display: flex; align-items: center; color: white; text-align: center;}
+.hero h2 {font-size: 2rem; margin-bottom: 15px;}
+.hero p {font-size: 1.2rem;}
+.btn {display: inline-block; margin-top: 20px; padding: 12px 25px; background: var(--secondary); color: white; border-radius: 5px; text-decoration: none; font-weight: bold;}
+.btn:hover {background: #e56b00;}
+
+/* Section */
+section {padding: 60px 0;}
+h2 {text-align: center; margin-bottom: 30px; color: var(--primary);}
+
+/* Programs */
+.program-list {display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;}
+.program-item {background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 3px 8px rgba(0,0,0,0.1); text-align: center; padding-bottom: 20px;}
+.program-item img {width: 100%; height: 180px; object-fit: cover;}
+.program-item h3 {margin: 15px 0; color: var(--secondary);}
+
+/* Testimoni */
+.testimoni-slider {text-align: center; min-height: 150px;}
+.slide {display: none;}
+.slide.active {display: block;}
+.slide p {font-style: italic;}
+.testimoni-nav {text-align: center; margin-top: 15px;}
+.testimoni-nav button {background: var(--primary); color: white; border: none; padding: 10px 15px; margin: 0 5px; border-radius: 50%; cursor: pointer;}
+.testimoni-nav button:hover {background: var(--secondary);}
+
+/* Contact */
+.contact p {text-align: center; margin-bottom: 8px;}
+.map-container {margin-top: 20px;}
+.map-container iframe {width: 100%; height: 300px; border: 0; border-radius: 8px;}
+
+/* Footer */
+footer {background: #002f5f; color: white; text-align: center; padding: 15px 0;}
+
+/* Responsive */
+@media(max-width: 768px) {
+  nav {display: none; flex-direction: column; background: var(--primary); position: absolute; top: 60px; right: 20px; padding: 10px; border-radius: 5px;}
+  nav a {margin: 10px 0;}
+  .menu-toggle {display: block;}
+}
